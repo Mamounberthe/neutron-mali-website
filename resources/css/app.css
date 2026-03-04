@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+    
+    body {
+        font-family: 'Inter', 'Poppins', sans-serif;
+    }
+}
+
+/* Styles de base uniquement - le reste est dans style.css */
